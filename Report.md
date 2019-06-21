@@ -14,11 +14,13 @@
 - INTRODUCTION TO ProMetaDB:
   
 - INTRODUCTION TO jPOST:
-  Proteomics database jpost(Japan ProteOme STandard Repository/Database) was developed in 2015 to integrate proteome 
+  Proteomics database jPOST(Japan ProteOme STandard Repository/Database) was developed in 2015 to integrate proteome 
   datasets generated from multiple projects and institutions.jPOSTrepo has unique features such as high-speed file upload 
   system and user-friendly interface with open-source libraries;all of the submission operations can be completed within a
   web browser.
 - INTRODUCTION TO Web Scraping [PMID]:
+  Web Scraping is the technique for extracting web elements ranging from simple extraction robots to online meta-servers.
+   
   
 ### OBJECTIVES
 - Develop a web scrapping application to retrieval proteomics metadata from jPOST
