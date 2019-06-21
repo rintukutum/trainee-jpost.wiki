@@ -4,9 +4,16 @@
 
 ### INTRODUCTION
 - INTRODUCTION TO PROTEOMICS
+  Proteomics is the study of structure and function of complete set of proteins present in a cell,organ or organism at 
+  given time.It can be used for study of protein-protein interaction,identification of posttranslational modification and 
+  analysis of two or more proteins.
 - INTRODUCTION TO PROTEOMICS METADATA
+  Proteomics Metadata are information about experimental context and analysis tools used for determination of 
+  proteins.Datasets from more than 900 different taxonomic identifiers are available in the PX repositories.Since 
+  proteomics dataset is partially understood,there is great opportunity for orthogonal reuse of public data.
 - INTRODUCTION TO ProMetaDB
 - INTRODUCTION TO jPOST
+  
 - INTRODUCTION TO Web Scraping [PMID]
 ### OBJECTIVES
 - Develop a web scrapping application to retrieval proteomics metadata from jPOST
