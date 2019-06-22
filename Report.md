@@ -32,7 +32,7 @@
 - INTRODUCTION TO Web Scraping [PMID]:
 
   Web Scraping is the technique for extracting web elements ranging from simple extraction robots to online meta-servers.
-   
+  The focus is to set a data scraping pipeline, with minimal programming effort and answer number of practical needs.
   
 ### OBJECTIVES
 - Develop a web scrapping application to retrieval proteomics metadata from jPOST
@@ -40,9 +40,12 @@
 - 
 ### MATERIAL METHODS
 - Python 3.7
-    - About
+  Python 3.7.3 is the third maintenance release of python 3.7 with several features such as Dataclasses,
+  Improved deprecationWarning handling,Built-in() breakpoint,context variables and python documentation translation.
+  
 - Selenium
-    - About
+  
+
 - lxml
    - About
 
