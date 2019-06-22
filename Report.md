@@ -51,7 +51,11 @@
   way.
    
 - lxml
-   - About
+  
+  lxml is a Pythonic ,mature binding for libxml2 and libxslt libraries. It provides safe and conveinent access to these 
+  libraries using ElementTree API.It extends ElementTree API  significantly to offer support for XPath,XML schema,XSLT
+  and much more.
+
 
 - Approach/Flowchart
    - 
