@@ -16,7 +16,12 @@
   proteomics dataset is partially understood,there is great opportunity for orthogonal reuse of public data.
 
 - INTRODUCTION TO ProMetaDB:
-  
+
+  Proteomics Metadata DataBase contains curated meta information(phenotypes, conditions/concentrations and their 
+  associated raw/processed files) for all existing proteomics studies.Retrieval of metadata has been done from 
+  existing resources like PeptideAtlas,jPOST,PRIDE,MassIVE.ProMetaDB enables researchers to perform easy and rapid 
+  acquisition of existing datasets for discovering novel peptides/proteins.
+
 - INTRODUCTION TO jPOST:
 
   Proteomics database jPOST(Japan ProteOme STandard Repository/Database) was developed in 2015 to integrate proteome 
@@ -25,6 +30,7 @@
   web browser.
 
 - INTRODUCTION TO Web Scraping [PMID]:
+
   Web Scraping is the technique for extracting web elements ranging from simple extraction robots to online meta-servers.
    
   
@@ -33,7 +39,7 @@
 - Create a database of publicly available proteomics studies in jPOST
 - 
 ### MATERIAL METHODS
-- Python 3.1
+- Python 3.7
     - About
 - Selenium
     - About
