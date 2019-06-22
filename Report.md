@@ -46,7 +46,10 @@
   
 - Selenium
   
-
+  Selenium Python bindings provide a simple API to write functional/acceptance tests using selenium WebDriver.Through 
+  Selenium Python API we can access all functionalities of Selenium WebDriver such as Firefox,Chrome etc in an intuitive 
+  way.
+   
 - lxml
    - About
 
