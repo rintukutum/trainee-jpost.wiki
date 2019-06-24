@@ -58,7 +58,9 @@
 
 
 - Approach/Flowchart
-   - 
+
+  1. Install Anaconda 
+    
 ### RESULTS AND DISCUSSION
 
 ### CONCLUSION
