@@ -59,7 +59,20 @@
 
 - Approach/Flowchart
 
-  1. Install Anaconda 
+  1. Install Anaconda.
+
+  2. Select the path and go to advanced setting of pc and open environmental variables.select the path and click on edit 
+     button to set environmental variable.For eg.
+
+     "C:\Users\Aagam\Anaconda3;C:\Users\Aagam\Anaconda3\Scripts;C:\Users\Aagam\Anaconda3\Library\bin"
+
+  3. Open Anaconda prompt and type the command "python3 -m pip install --upgrade pip" to install pip of latest version.
+     After that type the command "pip install selenium or conda install selenium" for accessing selenium webdriver.
+
+  4. For installation of Geckodriver,first download the latest version for windows 64 bit and then unzip the file by 
+     clicking on extract here.After that copy the file in some new folder let's say Geckodriver.Select and copy the path 
+     and paste it in environmental variable.After that restart the computer ,the error for geckodriver for executable path 
+     will be removed.   
     
 ### RESULTS AND DISCUSSION
 
