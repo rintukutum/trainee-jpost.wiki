@@ -76,20 +76,20 @@
   
   5. Now we can type our program in spyder.
 
-  6.We will first create a link to open url through selenium webdriver.After that we will inspect the clickable buttons 
-    from 1 to 14 using for loop and xpath.
+  6. We will first create a link to open url through selenium webdriver.After that we will inspect the clickable buttons 
+     from 1 to 14 using for loop and xpath.
   
-  7.For Extracting table from each page,import lxml.html and define the function let's say "extract_tb" .Again inspect the 
-    table element and extract particular element from page_content using getchildren() function.
+  7. For Extracting table from each page,import lxml.html and define the function let's say "extract_tb" .Again inspect 
+     the table element and extract particular element from page_content using getchildren() function.
   
-  8.Apply for loop and a condition to extract "href ID" present in the even position and append it to a empty list.Now 
-    import pickle ,which basically have two functions.First to dump object to a file object and second one is load,
-    which loads an object to a file object.
+  8. Apply for loop and a condition to extract "href ID" present in the even position and append it to a empty list.Now 
+     import pickle ,which basically have two functions.First to dump object to a file object and second one is load,
+     which loads an object to a file object.
   
-  9.Create a new file and extract information present inside the xml file.For that, we will run a for loop and apply 
-    condition if element gets Xml file,extract that href element.Again import pickle to dump file object.
+  9. Create a new file and extract information present inside the xml file.For that, we will run a for loop and apply 
+     condition if element gets Xml file,extract that href element.Again import pickle to dump file object.
 
-  10.Create a new file and import urllib and os module.Run the for loop for reading and writing data from file.       
+  10. Create a new file and import urllib and os module.Run the for loop for reading and writing data from file.       
     
 ### RESULTS AND DISCUSSION
 
