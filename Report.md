@@ -29,7 +29,7 @@
   system and user-friendly interface with open-source libraries;all of the submission operations can be completed within a
   web browser.
 
-- INTRODUCTION TO Web Scraping [PMID]:
+- INTRODUCTION TO Web Scraping:
 
   Web Scraping is the technique for extracting web elements ranging from simple extraction robots to online meta-servers.
   The focus is to set a data scraping pipeline, with minimal programming effort and answer number of practical needs.
@@ -97,4 +97,13 @@
 
 
 ### REFERENCE
-- [PMID] - TITLE
+- [PMID-20948568] - Kondethimmanahalli Chandramoulli and Pei-Yuan(2009) Quian Proteomics:Challenges,Techniques and 
+                    Possibilities to Overcome Biological Sample Complexity.
+
+- [PMID-23632294] - Glez-Pena D,Lourenco A,Lopez-Fernandez H,Reboiro-Jato M,Fdez-Riverola F(2014) Web Scraping 
+                    Technologies in an API World.
+
+- [PMID-6324006] - Yuki Moriya,Shin Kawano,Shjiro Okuda (2018) The Jpost environment:an integrated proteomics data
+                   repository and database.
+
+- [PMID-28118949] -Lennart Martens and Juan Antonio Vizcaino (2017) A Golden Age For Working With Public Proteomics Data.
