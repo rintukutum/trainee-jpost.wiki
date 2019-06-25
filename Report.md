@@ -70,11 +70,13 @@
      After that type the command "pip install selenium or conda install selenium" for accessing selenium webdriver.
 
   4. For installation of Geckodriver,first download the latest version for windows 64 bit and then unzip the file by 
-     clicking on extract here.After that copy the file in some new folder let's say Geckodriver.Select and copy the path 
+     clicking on extract here.After that copy the file in some new folder let's say Geckodriver. Copy the path 
      and paste it in environmental variable.After that restart the computer ,the error for geckodriver for executable path 
      will be removed. 
   
-  5. Now we can type our program in spyder   
+  5. Now we can type our program in spyder.
+
+  6.We will first open the database    
     
 ### RESULTS AND DISCUSSION
 
