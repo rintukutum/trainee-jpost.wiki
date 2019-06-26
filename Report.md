@@ -7,7 +7,12 @@
 
   Proteomics is the study of structure and function of complete set of proteins present in a cell,organ or organism at 
   given time.It can be used for study of protein-protein interaction,identification of posttranslational modification and 
-  analysis of two or more proteins.
+  analysis of two or more proteins.We are in the golden era of proteomics,where mass spectrometry (MS) based proteomics
+  are publicly available in many repositories.In 2011, ProteomeXchange(PX) consortium has adopted a unified framework to 
+  enable rapid dissemination of proteomics datasets existing in different repositories (PRIDE, MassIVE, PeptideAtlas, 
+  jPOST and iProX). PX follows the Minimum Information About a Proteomics Experiment (MIAPE) guidelines for the metadata; 
+  it provides only minimal information such as the title, description, species, modification, instrument, keywords and 
+  links to the repository etc.
 
 - INTRODUCTION TO PROTEOMICS METADATA:
 
