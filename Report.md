@@ -178,14 +178,14 @@ from selenium import webdriver
 import pickle
 import lxml.html as html
 
-hrefs = open('hrefs-jPOST.pickle', 'rb')
-hrefs_data = pickle.load(hrefs)
+hrefs = open('hrefs-jPOST.pickle', 'rb') #opening file and reading it to binary
+hrefs_data = pickle.load(hrefs)          #loading an object to a file object
 hrefs.close()
 
 driver = webdriver.Firefox()
 page_contents = []
-for href in hrefs_data:
-    webpage = 'https://repository.jpostdb.org/' + href
+for href in hrefs_data:              #running for loop to open each href_id
+    webpage = 'https://repository.jpostdb.org/' + href 
     driver.get(webpage)
     time.sleep(4)
     page_source=driver.page_source
@@ -194,14 +194,14 @@ for href in hrefs_data:
      #xmls.append(t.getchildren()[0].get('href'))
    
     
-def extract_href(x):
+def extract_href(x):      #defining a function for extracting each xml file
     tb = x.getchildren()[1].getchildren()[13].getchildren()[2].getchildren()[0].getchildren()[3].getchildren()[0].getchildren()
     # to find XML file
     idx = []
     i = 0
-    for element in tb:
+    for element in tb:      
         out = element.getchildren()[0].text
-        if out == 'XML file':
+        if out == 'XML file':         #if element gets xml file then append it to index
             idx.append(i)
         i = i + 1
     # href elemnt
@@ -238,10 +238,10 @@ project = open('hrefs-to-project-details.pickle', 'rb')
 hrefs = pickle.load(project)
 project.close()
 
-import os
+import os               #importing os for getting current xml directory
 #os.mkdir('./xml')
 i = 1
-for p in project_data:        
+for p in project_data:        #defining for loop for opening each xml file,reading and writing data from their
     file=urllib.request.urlopen('https://repository.jpostdb.org' + p)
     data=file.read()
     file.close()
