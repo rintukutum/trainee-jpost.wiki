@@ -121,45 +121,46 @@ Spyder Editor
 
 This is a temporary script file.
 """
-import time
-from selenium import webdriver
-import lxml.html as html
+import time                                                                    #import time module
+from selenium import webdriver                                                 #import webdriver module from selenium
+import lxml.html as html                                                       #import lxml.html module
 # from selenium.webdriver.common.Keys import Keys
 #-----------
 #Aagam Mishra
 #-----------
-def extract_tb(page_source):
-    page_content=html.document_fromstring(page_source)
-    table = page_content.getchildren()[1].getchildren()[13].getchildren()[2].getchildren()[4].getchildren()[8].getchildren()[1].getchildren()
-    href = []
-    for number in range(0,40):
-        if number % 2 == 0:
-            href.append(table[number].getchildren()[0].getchildren()[0].get('href'))
+def extract_tb(page_source):                #function to extract table
+    page_content=html.document_fromstring(page_source)      
+    table = page_content.getchildren()[1].getchildren()[13].getchildren()[2].getchildren()[4].getchildren()[8].getchildren()[1].getchildren()     #using getchildren() function to inspect and extract element
+    href = []                          #assigning empty list
+    for number in range(0,40):         #Running for loop from 0 to 40
+        if number % 2 == 0:            #using condition to get href id present in even position
+            href.append(table[number].getchildren()[0].getchildren()[0].get('href'))  #Appending table href_id to empty
+list                                                                         
     return href
 
 
 driver = webdriver.Firefox()
 time.sleep(5)
 jpost_href = []
-for i in range(1,15):
-   if i==1:
-      driver.get('https://repository.jpostdb.org/')
-      time.sleep(4)
+for i in range(1,15):  #Applying for loop for clickable buttons from 1 to 14
+   if i==1:            #Condition for automatically running the first page and extracting table contents
+      driver.get('https://repository.jpostdb.org/') 
+      time.sleep(4)    #defining loading time for page i.e. 4 seconds
       page_source=driver.page_source
       jpost_href.append(extract_tb(page_source))
    else:
-      driver.find_element_by_xpath("//a[@data-page=%d]" % (i)).click()
-      page_source=driver.page_source
+      driver.find_element_by_xpath("//a[@data-page=%d]" % (i)).click() #using xpath to find location of particular button
+      page_source=driver.page_source      
       jpost_href.append(extract_tb(page_source))
 
 hrefs=[]
-for i in jpost_href:
+for i in jpost_href:  #for loop for appending all href_id in a single list
     for j in i:
         hrefs.append(j)
         
-import pickle
-output = open('hrefs-jPOST.pickle','wb')
-pickle.dump(hrefs,output)           
+import pickle   #importing pickle module for object that is already serialized
+output = open('hrefs-jPOST.pickle','wb') # opening a file and writing it to binary
+pickle.dump(hrefs,output)                #dumps an object to a file object
 output.close()
 ```
 
