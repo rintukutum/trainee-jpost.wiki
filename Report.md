@@ -121,6 +121,8 @@ Spyder Editor
 
 This is a temporary script file.
 """
+#---This program involves the recursive working of clickable button and extraction of href_id from table_contents---#
+
 import time                                                                    #import time module
 from selenium import webdriver                                                 #import webdriver module from selenium
 import lxml.html as html                                                       #import lxml.html module
@@ -172,6 +174,8 @@ output.close()
 Created on Mon Jun 24 20:21:03 2019
 @author: Aaga
 """
+#---This program involves the recursive working of href_id and extraction of xml file from each id----# 
+
 import time
 from selenium import webdriver
 
@@ -231,6 +235,8 @@ output2.close()
 Created on Mon Jun 24 22:08:03 2019
 @author: Aaga
 """
+#---This program involves recursive working of xml file as well as extraction of data ---# 
+
 import urllib 
 import pickle
 
