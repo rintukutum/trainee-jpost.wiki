@@ -350,7 +350,7 @@ fileout.write('\n'.join(output))
 fileout.close()
 # Modification
 ```
-04-viz-data.R
+**04-viz-data.R**
 ```{r}
 rm(list=ls())
 data = read.csv('./data/jPOST-species-info.csv')
